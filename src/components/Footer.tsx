@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin, ExternalLink } from "lucide-react";
+import { GoogleBusinessIcon, GMB_PROFILE_URL } from "@/components/icons/GoogleBusinessIcon";
 import logo from "@/assets/logo.png";
 
 const Footer = () => {
@@ -71,7 +72,7 @@ const Footer = () => {
               <h5 className="text-sm font-heading font-semibold uppercase tracking-wider text-secondary mb-3">
                 Follow Us
               </h5>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 <a
                   href="https://www.facebook.com/profile.php?id=61595861372524"
                   target="_blank"
@@ -101,7 +102,17 @@ const Footer = () => {
                   className="w-10 h-10 rounded-xl bg-background/10 hover:bg-blue-500 text-background hover:text-white flex items-center justify-center transition-all duration-300 border border-background/20 hover:border-transparent hover:scale-110 shadow-sm"
                 >
                   <Linkedin className="w-5 h-5" />
-                </a> 
+                </a>
+                <a
+                  href={GMB_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Care Home Google Business Profile"
+                  title="Care Home Google Business Profile"
+                  className="w-10 h-10 rounded-xl bg-background/10 hover:bg-[#4285F4] text-background hover:text-white flex items-center justify-center transition-all duration-300 border border-background/20 hover:border-transparent hover:scale-110 shadow-sm"
+                >
+                  <GoogleBusinessIcon className="w-5 h-5" />
+                </a>
               </div>
             </div>
           </div>
@@ -147,12 +158,22 @@ const Footer = () => {
                 <Mail className="w-4 h-4 flex-shrink-0 text-background" />
                 <span>saibalsanyal2@gmail.com</span>
               </a>
-              <div className="flex items-start gap-3 text-background/80 pt-1">
+              <a
+                href={GMB_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Care Home on Google Business Profile"
+                className="flex items-start gap-3 text-background/80 hover:text-background transition-colors pt-1 group"
+              >
                 <MapPin className="w-4 h-4 mt-1 flex-shrink-0 text-background" />
                 <span className="leading-snug">
                   Panchpota Dhalai Bridge, Garia Station Road, Kolkata – 700152
+                  <span className="flex items-center gap-1 mt-1 text-xs font-semibold text-secondary group-hover:underline">
+                    <span>Google Business Profile</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </span>
                 </span>
-              </div>
+              </a>
             </div>
           </div>
         </div>
