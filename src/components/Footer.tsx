@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 const Footer = () => {
@@ -83,15 +83,25 @@ const Footer = () => {
                   <Facebook className="w-5 h-5" />
                 </a>
                 <a
-                  href="https://www.instagram.com/carehome967/"
+                  href="https://www.instagram.com/carehome9672026/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Care Home Instagram Page (@carehome967)"
-                  title="Care Home Instagram (@carehome967)"
+                  aria-label="Care Home Instagram Page (@carehome9672026)"
+                  title="Care Home Instagram (@carehome9672026)"
                   className="w-10 h-10 rounded-xl bg-background/10 hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-background hover:text-white flex items-center justify-center transition-all duration-300 border border-background/20 hover:border-transparent hover:scale-110 shadow-sm"
                 >
                   <Instagram className="w-5 h-5" />
                 </a>
+                <a
+                  href="https://www.linkedin.com/in/care-home-rehabilitation-centre-6619b3453/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Care Home LinkedIn Page"
+                  title="Care Home LinkedIn Page"
+                  className="w-10 h-10 rounded-xl bg-background/10 hover:bg-blue-500 text-background hover:text-white flex items-center justify-center transition-all duration-300 border border-background/20 hover:border-transparent hover:scale-110 shadow-sm"
+                >
+                  <Linkedin className="w-5 h-5" />
+                </a> 
               </div>
             </div>
           </div>

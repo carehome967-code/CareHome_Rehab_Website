@@ -4,7 +4,7 @@ import { useSEO } from "@/hooks/useSEO";
 import { FadeIn } from "@/components/animations/FadeIn";
 import heroContact from "@/assets/hero-contact.jpg";
 import visitingCard from "@/assets/VisitingCard.jpeg";
-import { Phone, Mail, MapPin, Send, Facebook, Instagram, Share2 } from "lucide-react";
+import { Phone, Mail, MapPin, Send, Facebook, Instagram, Share2, Linkedin } from "lucide-react";
 
 const ContactPage = () => {
   useSEO({
@@ -136,14 +136,24 @@ const ContactPage = () => {
                         <span>Facebook</span>
                       </a>
                       <a
-                        href="https://www.instagram.com/carehome967/"
+                        href="https://www.instagram.com/carehome9672026/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label="Care Home Instagram Page (@carehome967)"
+                        aria-label="Care Home Instagram Page (@carehome9672026)"
                         className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-pink-500/10 hover:bg-gradient-to-r hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-pink-600 hover:text-white border border-pink-500/20 font-medium text-sm transition-all duration-300 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95"
                       >
                         <Instagram className="w-4 h-4 flex-shrink-0" />
                         <span>Instagram</span>
+                      </a>
+                      <a
+                        href="https://www.linkedin.com/in/care-home-rehabilitation-centre-6619b3453/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Care Home LinkedIn Page"
+                        className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-blue-500/10 hover:bg-blue-500 text-blue-600 hover:text-white border border-blue-500/20 font-medium text-sm transition-all duration-300 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-95"
+                      >
+                        <Linkedin className="w-4 h-4 flex-shrink-0" />
+                        <span>LinkedIn</span>
                       </a>
                     </div>
                   </div>
